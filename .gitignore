@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environments / local settings
+.venv/
+venv/
+env/
+.env
+
+# Data and generated outputs (never tracked)
+cache/
+results/
+
+
+*.pkl
+*.npy
+*.npz
+*.mat
+*.edf
+*.set
+*.fdt
+
+# Third-party repositories and checkpoints (fetched separately)
+benchmark/BIOT/repo/
+benchmark/LaBraM/repo/
+benchmark/LEAD/repo/
+benchmark/*/checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# IDE / OS
+.idea/
+.vscode/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+.ipynb_checkpoints/
+
+# Logs / temp
+*.log
+*.tmp
+*.bak

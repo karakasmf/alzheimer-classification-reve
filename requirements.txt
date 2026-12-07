@@ -1,0 +1,24 @@
+# Core
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+seaborn
+tqdm
+
+# PyTorch: install the build that matches your CUDA version, see https://pytorch.org/get-started/locally/
+torch
+
+# EEG preprocessing (window cache) and electrode montages (LEAD)
+mne
+
+# REVE foundation model (Hugging Face, trust_remote_code)
+transformers
+huggingface-hub
+
+# Benchmarks
+einops                       # LaBraM, LEAD
+timm==0.4.12                 # LaBraM
+linear-attention-transformer # BIOT
+reformer_pytorch             # LEAD (imported by its attention layers)

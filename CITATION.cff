@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Subject-Independent Alzheimer's Disease Classification from EEG with REVE and Learnable Channel-to-Channel Attention (code)"
+authors:
+  - family-names: "Karakaş"
+    given-names: "Mehmet Fatih"
+    orcid: "https://orcid.org/0000-0003-0233-6141"
+    affiliation: "Erzincan Binali Yıldırım University"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Subject-Independent Alzheimer's Disease Classification From EEG Signals Using A Pretrained Foundation Model With Learnable Channel-To-Channel Attention"
+  authors:
+    - family-names: "Karakaş"
+      given-names: "Mehmet Fatih"
+      orcid: "https://orcid.org/0000-0003-0233-6141"
+  journal: "Enginoscope"
+  volume: 2
+  start: 1
+  end: 16
+  year: 2026
+  url: "https://dergipark.org.tr/en/pub/enginoscope/article/1882868"
